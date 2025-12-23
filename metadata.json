@@ -1,0 +1,5 @@
+{
+  "name": "Omnichannel Agent Configurator",
+  "description": "A configuration dashboard for the Omnichannel AI Real Estate Agent, providing system prompts, n8n workflows, and implementation guides.",
+  "requestFramePermissions": []
+}
